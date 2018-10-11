@@ -1,6 +1,6 @@
 1. channelGrouping
-[About Channel Groupings](https://support.google.com/analytics/answer/6010097?hl=en)
-[Default channel definitions](https://support.google.com/analytics/answer/3297892?hl=en)
+* [About Channel Groupings](https://support.google.com/analytics/answer/6010097?hl=en)
+* [Default channel definitions](https://support.google.com/analytics/answer/3297892?hl=en)
 2. date
 3. device
 4. fullVisitorId
